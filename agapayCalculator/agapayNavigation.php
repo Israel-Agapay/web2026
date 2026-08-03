@@ -28,7 +28,7 @@
 		<li><a href = "agapaySubtraction.php" target="mid_column">Subtraction</a></li>
 		<li><a href = "agapayMultiplication.php" target="mid_column">Multiplication</a></li>
 		<li><a href = "agapayDivision.php" target="mid_column">Division</a></li>
-		<li><a href = "agapayIndex.php">Logout</a></li>
+		<li><a href = "agapayIndex.php" target="_top">Logout</a></li>
 	</ul>
 
 </body>

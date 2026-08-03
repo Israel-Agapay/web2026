@@ -16,6 +16,21 @@
 	</style>
 </head>
 <body>
+		<?php
+		if($_SERVER["REQUEST_METHOD"] === "POST"){
+			$agapaynum1 = $_POST['agapaynum1'];
+			$agapaynum2 = $_POST['agapaynum2'];
+
+			if(is_numeric($agapaynum1) && is_numeric($agapaynum2)){
+				$result = $agapaynum1 * $agapaynum2;
+			}else{
+				$result = "Please enter a number.";
+			}
+
+		}
+
+	?>
+
 	<div class = "whole-page">
 		<h1>MULTIPLICATION</h1>
 		<form action="agapayMultiplication.php" method="POST">
@@ -36,7 +51,7 @@
 				</tr>
 				<tr>
 					<td><label>The Product of two numbers is:</label></td>
-					<td><input type="number" name="result"></td>
+					<td><input type="number" name="result" value = "<?php echo isset($result) ? $result : "" ?>" readonly></td>
 				</tr>
 			</table>
 		</h2>

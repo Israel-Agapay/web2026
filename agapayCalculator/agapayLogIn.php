@@ -43,6 +43,12 @@
 </head>
 <body>
 
+	<?php
+		include_once("agapayLoginFunction.php");
+	?>
+
+	<form method="POST">
+
 	<h1>LOGIN FORM</h1>
 	
 	<h2>
@@ -59,11 +65,12 @@
 		</table>
 	</h2>
 	
-	<button class = "agapayLogIn">LOGIN</button>
+	<button class = "agapayLogIn" name="agapayLogin">LOGIN</button>
 	<button class = "agapayClear">CLEAR</button>
 	<br>
 	<br>
 	<br>
 	<a href = "agapayRegistration.php" <h2><b>REGISTRATION<b></h2> 
+</form>
 </body>
 </html>

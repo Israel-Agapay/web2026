@@ -131,7 +131,7 @@
 			</tr>
 		</table>
 	</h2>
-		<a href = "agapayLogin.php"><button type="submit" class="agapayRegister" name="agapayRegister">REGISTER</button></a>
+		<button type="submit" class="agapayRegister" name="agapayRegister">REGISTER</button>
 		<button type="reset" class="agapayClear">
 		    CLEAR
 		</button>
