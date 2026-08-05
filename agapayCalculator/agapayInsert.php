@@ -1,9 +1,7 @@
 <?php
-
     include_once("agapayConnection.php");
 
     if(isset($_POST['agapayRegister'])){
-
         $agapayFname = $_POST['agapayFname'];
         $agapayLname = $_POST['agapayLname'];
         $agapayEmail = $_POST['agapayEmail'];
@@ -18,24 +16,27 @@
         $agapayZipCode = $_POST['agapayZipCode'];
         $agapayCountry = $_POST['agapayCountry'];
 
-
-        $registration = mysqli_query($agapay_conn, "INSERT INTO agapayregistration(
-        agapayFname,agapayLname,agapayEmail,agapayUsername,agapayPassword,agapayConPassword,
-        agapayPhoneNumber,agapayStressAdd,agapayBarangay,agapayCity,agapayStateProvince,agapayZipCode
-        ,agapayCountry
-        ) VALUES ('$agapayFname','$agapayLname','$agapayEmail','$agapayUsername','$agapayPassword','$agapayConPassword',
-        '$agapayPhoneNumber','$agapayStressAdd','$agapayBarangay','$agapayCity','$agapayStateProvince','$agapayZipCode',
-        '$agapayCountry'
+        $registration = mysqli_query($agapay_conn, "INSERT INTO agapayregistration
+        (
+            agapayFname,agapayLname,agapayEmail,agapayUsername,agapayPassword,agapayConPassword,
+            agapayPhoneNumber,agapayStressAdd,agapayBarangay,agapayCity,agapayStateProvince,
+            agapayZipCode,agapayCountry
+        )
+        VALUES 
+        (
+            '$agapayFname','$agapayLname','$agapayEmail','$agapayUsername','$agapayPassword',
+            '$agapayConPassword','$agapayPhoneNumber','$agapayStressAdd','$agapayBarangay',
+            '$agapayCity','$agapayStateProvince','$agapayZipCode','$agapayCountry'
         )");
 
         if($registration){
-            echo '<script>alert ("Account registered successfully!")</script>';
             header("location: agapayLogin.php");
             exit();
         }else{
-            echo '<scirpt>alert ("Account Registered Failed!")</script>';
+            echo '<script>alert ("Account Failed regitered!")</script>';
         }
 
     }
+
 
 ?>

@@ -33,7 +33,7 @@
 
 	<div class = "whole-page">
 		<h1>SUBTRACTION</h1>
-		<form action="agapayDivision.php" method="POST">
+		<form action="agapaySubtraction.php" method="POST">
 			<h2>
 			<table>
 				<tr>
@@ -57,7 +57,5 @@
 		</h2>
 		</form>
 	</div>
-	<?php
-	?>
 </body>
 </html>
