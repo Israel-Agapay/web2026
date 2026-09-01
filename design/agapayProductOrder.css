@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background-color: goldenrod;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+}
+
+h1{
+    color: rgb(59, 59, 247);
+    font-family: tahoma;
+    font-weight: bolder;
+    align-self: flex-start;
+    margin-left: 37%;
+}
+.main-Box {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.photo img {
+    width: 150px;
+    height: 150px;
+}
+
+.child-Box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    color: green;
+    font-weight: bold;
+    width: 200px;
+}
+
+.submitButton {
+    background-color: rgb(238, 78, 78);
+    color: white;
+    padding: 10px;
+    width: 120px;
+}

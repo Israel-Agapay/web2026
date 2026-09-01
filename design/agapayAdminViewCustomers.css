@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    background-color: goldenrod;
+}
+h1{
+    color: blue;
+    font-family: tahoma;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+}
+table,th,tr,td{
+    border: 2px solid black;
+    padding: 10px;
+    color: green;
+}
+td,th{
+    font-family: tahoma;
+    font-weight: bolder;
+}
+button{
+    border: none;
+    background-color: rgb(255, 231, 231,0.8);
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}

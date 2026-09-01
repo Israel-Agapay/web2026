@@ -1,0 +1,17 @@
+body{
+    margin: 0;
+    background-color: lightsalmon;
+}
+h1{
+    color: blue;
+    font-family: tahoma;
+    font-size: 28px;
+    margin-left: 10px;
+}
+p{
+    color: green;
+    font-family: tahoma;
+    font-weight:bold;
+    margin-left: 10px;
+}
+

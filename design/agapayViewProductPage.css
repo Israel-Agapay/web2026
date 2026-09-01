@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    background-color: goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h1{
+    color: blue;
+    font-family: tahoma;
+    font-weight: bolder;
+    text-align: center;
+}
+h2{
+    color: green;
+    font-family: tahoma;
+    font-weight: bolder;
+    text-align: center;
+    margin: 0;
+}
+input{
+    border-radius: 10px;
+    margin-top: 5px;
+    padding: 3px;
+}
+.main-Box{
+    display: flex;
+}
+.child-Box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+img{
+    width: 120px;
+    height: 130px;
+}
+.buttonOrder{
+    display: flex;
+    align-items: center;
+}
+button{
+    background-color: powderblue;
+    color: whitesmoke;
+    padding: 5px;
+}

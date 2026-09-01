@@ -1,0 +1,49 @@
+body{
+    background-color: goldenrod;
+}
+.Main-Box{
+    display: flex;
+    flex-wrap: wrap;
+}
+h1{
+    color: blue;
+    text-align: center;
+    font-family: tahoma;
+}
+.Main-ChildBox1{
+    flex: 1;
+    min-width: 400px;
+    min-height: 400px;
+    border: 1px solid black;
+    margin: 14px 10px;
+    background-color: white;  
+    padding-top: 10px;
+    display: flex;             
+    flex-direction: column;  
+}
+
+.Main-ChildBox1 img{
+    width: 250px;
+    height: 300px;
+    align-self: center;       
+    margin-bottom: 10px;
+}
+.viewButton {
+    background-color: rgb(229, 201, 130);
+    color: black;
+    border-radius: 10px;  
+    padding: 6px 14px;    
+    margin: 10px 20px;    
+    font-family: tahoma;
+    font-weight: bold;
+    width: 93%;
+}
+.Main-ChildBox1 h2{
+    color: green;
+    font-size: 18px;
+    margin: 4px 0; 
+    padding-left: 10px;
+}
+small{
+    color: blue;
+}

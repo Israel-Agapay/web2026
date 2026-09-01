@@ -1,0 +1,52 @@
+body{
+    background-color: goldenrod;
+}
+.Main-Box{
+    display: flex;
+    flex-wrap: wrap;
+}
+.Main-ChildBox1, .Main-ChildBox2, .Main-ChildBox3, .Main-ChildBox4
+,.Main-ChildBox5, .Main-ChildBox6, .Main-ChildBox7, .Main-ChildBox8 {
+    flex: 1;
+    min-width: 400px;
+    min-height: 400px;
+    border: 1px solid black;
+    margin: 14px 10px;
+    background-color: white;  
+    padding-top: 10px;
+    display: flex;             
+    flex-direction: column;  
+}
+
+.Main-ChildBox1 img, .Main-ChildBox2 img, .Main-ChildBox3 img, .Main-ChildBox4 img 
+,.Main-ChildBox5 img, .Main-ChildBox6 img, .Main-ChildBox7 img, .Main-ChildBox8 img {
+    width: 250px;
+    height: 300px;
+    align-self: center;       
+    margin-bottom: 10px;
+}
+button {
+    background-color: rgb(229, 201, 130);
+    color: black;
+    border-radius: 10px;
+    align-self: flex-start;   
+    padding: 6px 14px;        
+    margin-left: 10px;
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+.Main-ChildBox1 h2, .Main-ChildBox2 h2, .Main-ChildBox3 h2, .Main-ChildBox4 h2 
+,.Main-ChildBox5 h2, .Main-ChildBox6 h2, .Main-ChildBox7 h2, .Main-ChildBox8 h2{
+    color: green;
+    font-size: 18px;
+    margin: 4px 0; 
+    padding-left: 10px;
+}
+small{
+    color: blue;
+}
+h1{
+    color: blue;
+    font-family: tahoma;
+    text-align: center;
+}

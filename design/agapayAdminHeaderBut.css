@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    background-color: lightsalmon;
+}
+.topbutton{
+    display: flex;
+    margin-bottom: 10px;
+}
+.agapayCustomer,.agapayProducts{
+    background-color: orangered;
+    color: white;
+    padding: 5px;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.agapayLogout{
+    background-color: green;
+    width: 105px;
+    color: white;
+    padding: 5px;
+    margin-left: 5px;
+}

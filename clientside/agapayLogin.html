@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>CLIENT LOGIN</title>
+    <link rel="stylesheet" href="../design/agapayLogin.css">
+</head>
+<body>
+
+	<form action="../server/agapayLogin.php" method="POST" autocomplete="OFF">
+
+		<h1>LOGIN FORM</h1>
+		
+		<h2>
+			<table>
+				<tr>
+					<td><label>Username</label></td>
+					<td> <input type="text" id="agapayUsername" name="agapayUsername" required value=""></td>
+				</tr>
+
+				<tr>
+					<td><label>Password</label></td>
+					<td> <input type="Password" id="agapayPassword" name="agapayPassword" required value=""></td>
+				</tr>
+			</table>
+		</h2>
+		
+		<button class = "agapayLogIn" name="agapayLogin">LOGIN</button>
+		<button type="button" class = "agapayClear" name="clear">CLEAR</button>
+	</form>
+		<br>
+		<a href="agapayRegister.html"><h2><b>REGISTRATION</b></h2></a>
+</body>
+</html>

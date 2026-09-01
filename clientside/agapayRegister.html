@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>REGISTRATION</title>
+    <link rel="stylesheet" href="../design/agapayRegister.css">
+</head>
+<body>
+
+	<form class="" action="../server/agapayRegister.php" method="POST" autocomplete="OFF">
+		
+	<h1>REGISTRATION FORM</h1>
+	
+	<h2>
+		<table>
+			<tr>
+				<td><label>Full Name</label></td>
+				<td> <label for="agapayBlankName"><label></td>
+				<td> <input type="text" id="agapayFname" name="agapayFname" required value=""></td>
+				<td><input type="text" id="agapayLname" name="agapayLname" required value=""></td>
+			</tr>
+
+			<tr>
+				<td> <label for="agapayBlankName"><label></td>
+				<td> <label for="agapayBlankName"><label></td>
+				<td><label for="agapayFname">First Name</label></td>
+				<td><label for="agapayLname">Last Name</label></td>
+			</tr>
+
+			<tr>
+				<td><label>E-Mail</label></td>
+				<td> <label for="agapayBlankName"><label></td>
+				<td><input type="email" id="agapayEmail" name="agapayEmail" required value=""></td>
+				<td> <label for="agapayBlankName"><label></td>
+			</tr>
+			<tr>
+				<td><label>Username</label></td>
+				<td> <label for="agapayBlankName"><label></td>
+				<td><input type="text" id="agapayUsername" name="agapayUsername" required value=""></td>
+				<td> <label for="agapayBlankName"><label></td>
+			</tr>
+			<tr>
+				<td><label>Password</label></td>
+				<td> <label for="agapayBlankName"><label></td>
+				<td><input type="Password" id="agapayPassword" name="agapayPassword" required value=""></td>
+				<td> <label for="agapayBlankName"><label></td>
+			</tr>
+			<tr>
+				<td><label>Confirm Password</label></td>
+				<td> <label for="agapayBlankName"><label></td>
+				<td><input type="Password" id="agapayConPassword" name="agapayConPassword" required value=""></td>
+				<td> <label for="agapayBlankName"><label></td>
+			</tr>
+		</table>
+	</h2>
+		<button type="submit" class="agapayRegister" name="agapayRegister">REGISTER</button>
+		<button type="reset" class="agapayClear">
+		    CLEAR
+		</button>
+    </form>
+</body>
+</html>
